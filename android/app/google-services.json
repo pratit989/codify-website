@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "609708824956",
+    "firebase_url": "https://codify-905d9-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "codify-905d9",
+    "storage_bucket": "codify-905d9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609708824956:android:44c05afa7a7df4737aacf9",
+        "android_client_info": {
+          "package_name": "com.codifytech.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlnH1YBNl1RFwP6L82WVxhUZzQ7PaqjVA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609708824956:android:78ce2b845cd0ca2c7aacf9",
+        "android_client_info": {
+          "package_name": "com.mycompany.codify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlnH1YBNl1RFwP6L82WVxhUZzQ7PaqjVA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
